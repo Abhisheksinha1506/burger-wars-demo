@@ -1,0 +1,6 @@
+arcade
+action
+arena-battler
+fast-food
+top-down
+fan-remake

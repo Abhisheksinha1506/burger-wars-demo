@@ -1,0 +1,1 @@
+Burger Wars is a fast-food-themed arena battler fan tribute. The source zip contains only docx audits and a demo exe filename, so this builds an original chef-vs-food combat game: WASD to move, Space to attack, survive six waves ending in a Head Chef boss.
