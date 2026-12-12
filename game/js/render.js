@@ -101,7 +101,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#ffb300'; ctx.font = 'bold 46px monospace';
     ctx.fillText('GRILL LINE BRAWL', vw / 2, vh / 2 - 80);
     ctx.fillStyle = '#d7a86e'; ctx.font = 'bold 18px monospace';
-    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 52);
+    ctx.fillText('The fast food fights back', vw / 2, vh / 2 - 52);
     ctx.fillStyle = '#999'; ctx.font = '15px monospace';
     ctx.fillText('one spatula against the whole menu', vw / 2, vh / 2 - 22);
     ctx.fillStyle = '#ccc'; ctx.font = '16px monospace';

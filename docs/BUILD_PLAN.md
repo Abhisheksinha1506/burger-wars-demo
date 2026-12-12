@@ -1,4 +1,4 @@
-# Build plan — Grill Line Brawl (fan tribute)
+# Build plan — Grill Line Brawl
 
 ## Design
 - Top-down arena (760×520) checker floor, fryer-wire border.

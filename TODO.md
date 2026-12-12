@@ -1,4 +1,4 @@
-# TODO — Grill Line Brawl tribute
+# TODO — Grill Line Brawl
 
 - [ ] Optional: localStorage high-score table.
 - [ ] Optional: WebAudio bleeps for hits/pickups.

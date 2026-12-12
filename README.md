@@ -4,7 +4,7 @@
 
 Head chef against an army of angry fast food. Swing your spatula and survive six waves.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://grill-line-brawl.vercel.app
 

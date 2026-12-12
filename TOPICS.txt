@@ -3,7 +3,6 @@ arcade
 arena-battler
 fast-food
 top-down
-fan-game
 browser-game
 html5-canvas
 javascript
