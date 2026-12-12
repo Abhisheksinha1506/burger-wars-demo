@@ -1,22 +1,12 @@
-# Burger Wars
+# Grill Line Brawl
 
 ![Concept art: A furious chef swings a spatula at an army of fries, nuggets, pickles and shakes on a chequered grill.](docs/concept-art.svg)
 
-## Overview
+Head chef against an army of angry fast food. Swing your spatula and survive six waves.
 
-Burger Wars is a fast-food-themed arena battler — a fan tribute to a lost
-demo whose only surviving artifact is the filename `BurgerWarzDemo.exe`
-inside a bundle of audit documentation. Because no manual, screenshots, or
-playable build survive, this project rebuilds the spirit of the demo as an
-original game: you are the chef, the enemies are the food, and the kitchen
-is a war table.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-The source zip contains seven `.docx` audit documents and a nested archive
-holding only `old-games.nfo`. The audits agree on exactly one fact: Burger
-Wars was a fast-food-themed game demo for Windows. Controls, levels,
-mechanics, and the genre beyond "themed game" are all listed as unknown.
-Every concrete mechanic in this build is a reconstruction, clearly labeled
-as such — nothing here claims to be the original game.
+**Play it:** https://grill-line-brawl.vercel.app
 
 ## Features
 
@@ -92,7 +82,6 @@ most valuable drop against the boss), and Pickles are worth 250 flat score.
 - `game/tests/smoke.js` — fifteen headless checks covering data sanity,
   spawning, movement, combat, contact damage, pickups, wave progression,
   and restart.
-- `wiki/` — self-contained evidence audit and per-system design notes.
 - `docs/` — build plan, playtest notes, and known issues.
 
 ## Roadmap / known issues
@@ -103,27 +92,10 @@ limitations: no audio at all, per-session score only, simple seek-and-
 separate enemy AI with no pathfinding (unnecessary on an open arena), and
 no touch controls. See `docs/KNOWN_ISSUES.md` for details.
 
-## Background / history
-
-Burger Wars appears in this archive only as documentation: seven audit
-reports describing a fast-food-themed Windows demo, plus an `.nfo` file.
-The executable itself was never included — only its filename survives.
-This repository is an original work inspired by that description, created
-for preservation-through-rebuild purposes.
-
 ## Credits
 
-All code, procedural art, and design in this repository are original work
-produced for this tribute. No assets were extracted from the source
-archive; the only surviving binary reference is a filename.
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for archival and educational
-purposes. It is not affiliated with, endorsed by, or connected to the
-original developers or publishers of Burger Wars. All trademarks belong to
-their respective owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see `LICENSE` for the full text.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

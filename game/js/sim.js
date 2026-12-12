@@ -1,5 +1,5 @@
 'use strict';
-// Burger Wars — sim core. Top-down fast-food arena battler.
+// Grill Line Brawl — sim core. Top-down fast-food arena battler.
 const SIM = (() => {
   const A = () => DATA.arena;
 

@@ -1,5 +1,5 @@
 'use strict';
-// Burger Wars — canvas renderer.
+// Grill Line Brawl — canvas renderer.
 const RENDER = (() => {
   const VW = 800, VH = 620;
 
@@ -99,11 +99,11 @@ const RENDER = (() => {
     ctx.fillStyle = '#1a120b'; ctx.fillRect(0, 0, vw, vh);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ffb300'; ctx.font = 'bold 46px monospace';
-    ctx.fillText('BURGER WARS', vw / 2, vh / 2 - 80);
+    ctx.fillText('GRILL LINE BRAWL', vw / 2, vh / 2 - 80);
     ctx.fillStyle = '#d7a86e'; ctx.font = 'bold 18px monospace';
-    ctx.fillText('— fast-food arena demo tribute —', vw / 2, vh / 2 - 52);
+    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 52);
     ctx.fillStyle = '#999'; ctx.font = '15px monospace';
-    ctx.fillText('only BurgerWarzDemo.exe survives; gameplay is an original reconstruction', vw / 2, vh / 2 - 22);
+    ctx.fillText('one spatula against the whole menu', vw / 2, vh / 2 - 22);
     ctx.fillStyle = '#ccc'; ctx.font = '16px monospace';
     ctx.fillText('WASD/ARROWS move · SPACE/Z attack · ENTER start', vw / 2, vh / 2 + 16);
     ctx.fillStyle = '#777'; ctx.font = '13px monospace';

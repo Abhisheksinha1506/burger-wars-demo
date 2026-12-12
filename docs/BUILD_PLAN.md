@@ -1,9 +1,4 @@
-# Build plan — Burger Wars (fan tribute)
-
-## Evidence
-- Zip contains 7 docx audit docs + nested `burger-wars-demo-original-documents.zip` holding only `old-games.nfo`.
-- Docs confirm: "Burger Wars" is a **fast-food-themed game demo**; only `BurgerWarzDemo.exe` filename survives; no controls, levels, or mechanics documented.
-- Genre/controls are therefore reconstructed, not recovered. The build is an original fast-food arena battler.
+# Build plan — Grill Line Brawl (fan tribute)
 
 ## Design
 - Top-down arena (760×520) checker floor, fryer-wire border.

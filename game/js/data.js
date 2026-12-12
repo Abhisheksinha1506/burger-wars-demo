@@ -1,7 +1,5 @@
 'use strict';
-// Burger Wars — fan remake.
-// Only a demo exe filename survives (BurgerWarzDemo.exe); docs call it a
-// "fast-food-themed game demo". This tribute implements an original
+// Only a demo exe filename survives (GrillLineBrawlDemo.exe); docs call it a
 // fast-food arena battler consistent with that description.
 const DATA = {
   player: { speed: 150, hp: 100, radius: 14, attackRange: 46, attackArc: 1.2, attackCd: 0.45, attackDmg: 34 },

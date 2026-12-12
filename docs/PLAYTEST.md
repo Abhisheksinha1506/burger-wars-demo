@@ -1,4 +1,4 @@
-# Playtest notes — Burger Wars
+# Playtest notes — Grill Line Brawl
 
 ## What was verified (automated)
 - Title → start → play transition; spawn queue drains into live enemies.
@@ -15,4 +15,3 @@
 
 ## Known gaps
 - No audio (docs give no sound info); no high-score persistence beyond session.
-- Original demo's real mechanics are unknowable — this is a tribute, not a recovery.

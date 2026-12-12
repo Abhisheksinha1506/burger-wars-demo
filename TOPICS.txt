@@ -1,6 +1,9 @@
-arcade
 action
+arcade
 arena-battler
 fast-food
 top-down
-fan-remake
+fan-game
+browser-game
+html5-canvas
+javascript

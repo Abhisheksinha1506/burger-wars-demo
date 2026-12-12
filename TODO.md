@@ -1,4 +1,4 @@
-# TODO — Burger Wars tribute
+# TODO — Grill Line Brawl tribute
 
 - [ ] Optional: localStorage high-score table.
 - [ ] Optional: WebAudio bleeps for hits/pickups.

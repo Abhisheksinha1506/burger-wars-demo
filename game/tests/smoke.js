@@ -1,5 +1,5 @@
 'use strict';
-// Headless smoke test for Burger Wars.
+// Headless smoke test for Grill Line Brawl.
 const path = require('path');
 global.DATA = require(path.join(__dirname, '..', 'js', 'data.js'));
 const SIM = require(path.join(__dirname, '..', 'js', 'sim.js'));
