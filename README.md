@@ -1,5 +1,7 @@
 # Burger Wars
 
+![Concept art: A furious chef swings a spatula at an army of fries, nuggets, pickles and shakes on a chequered grill.](docs/concept-art.svg)
+
 ## Overview
 
 Burger Wars is a fast-food-themed arena battler — a fan tribute to a lost
